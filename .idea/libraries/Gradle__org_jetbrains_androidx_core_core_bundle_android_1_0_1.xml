@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.jetbrains.androidx.core:core-bundle-android:1.0.1" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.jetbrains.androidx.core" artifactId="core-bundle-android" version="1.0.1" baseVersion="1.0.1" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/4651d16fea5becbcc1df697708b77134/transformed/core-bundle-release/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/4651d16fea5becbcc1df697708b77134/transformed/core-bundle-release/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/4651d16fea5becbcc1df697708b77134/transformed/core-bundle-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

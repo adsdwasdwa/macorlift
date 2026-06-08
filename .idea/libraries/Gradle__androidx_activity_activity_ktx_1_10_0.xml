@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.activity:activity-ktx:1.10.0" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.activity" artifactId="activity-ktx" version="1.10.0" baseVersion="1.10.0" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/f980c3729b461bdb3c0fe095036bfa08/transformed/activity-ktx-1.10.0/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/f980c3729b461bdb3c0fe095036bfa08/transformed/activity-ktx-1.10.0/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/f980c3729b461bdb3c0fe095036bfa08/transformed/activity-ktx-1.10.0/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

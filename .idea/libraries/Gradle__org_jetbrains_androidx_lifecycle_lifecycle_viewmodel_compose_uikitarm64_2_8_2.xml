@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: org.jetbrains.androidx.lifecycle:lifecycle-viewmodel-compose-uikitarm64:2.8.2" type="kotlin.native" external-system-id="GRADLE">
+    <properties groupId="org.jetbrains.androidx.lifecycle" artifactId="lifecycle-viewmodel-compose-uikitarm64" version="2.8.2" baseVersion="2.8.2" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.androidx.lifecycle/lifecycle-viewmodel-compose-uikitarm64/2.8.2/40d422dd72b7a63049066a1f783e4fb2f652c49d/lifecycle-viewmodel-compose.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.androidx.lifecycle/lifecycle-viewmodel-compose-uikitarm64/2.8.2/d3ebc27a662b32d1c97212a48d6885f39b67991b/lifecycle-viewmodel-compose-uikitarm64-2.8.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

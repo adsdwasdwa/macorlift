@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.savedstate:savedstate-ktx:1.2.1" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.savedstate" artifactId="savedstate-ktx" version="1.2.1" baseVersion="1.2.1" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/f0130495c8e60769372d5141ecdafd6b/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/f0130495c8e60769372d5141ecdafd6b/transformed/savedstate-ktx-1.2.1/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/f0130495c8e60769372d5141ecdafd6b/transformed/savedstate-ktx-1.2.1/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

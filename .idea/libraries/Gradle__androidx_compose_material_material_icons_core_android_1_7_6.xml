@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.compose.material:material-icons-core-android:1.7.6" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.compose.material" artifactId="material-icons-core-android" version="1.7.6" baseVersion="1.7.6" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/4662ebefa1f2dd5a6e3b8e2fce3fc512/transformed/material-icons-core-release/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/4662ebefa1f2dd5a6e3b8e2fce3fc512/transformed/material-icons-core-release/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/4662ebefa1f2dd5a6e3b8e2fce3fc512/transformed/material-icons-core-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.room:room-runtime-android:2.7.0-alpha11" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.room" artifactId="room-runtime-android" version="2.7.0-alpha11" baseVersion="2.7.0-alpha11" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/42b799c930e63d872d0abcda29d238bc/transformed/room-runtime-release/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/42b799c930e63d872d0abcda29d238bc/transformed/room-runtime-release/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/42b799c930e63d872d0abcda29d238bc/transformed/room-runtime-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

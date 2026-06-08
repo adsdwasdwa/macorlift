@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.compose.animation:animation-android:1.7.6" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.compose.animation" artifactId="animation-android" version="1.7.6" baseVersion="1.7.6" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/73349c1fb1476ccf3a1d08f92b691ce2/transformed/animation-release/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/73349c1fb1476ccf3a1d08f92b691ce2/transformed/animation-release/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/73349c1fb1476ccf3a1d08f92b691ce2/transformed/animation-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

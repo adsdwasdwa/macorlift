@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.sqlite:sqlite-framework-iosarm64:2.5.0-alpha11" type="kotlin.native" external-system-id="GRADLE">
+    <properties groupId="androidx.sqlite" artifactId="sqlite-framework-iosarm64" version="2.5.0-alpha11" baseVersion="2.5.0-alpha11" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.sqlite/sqlite-framework-iosarm64/2.5.0-alpha11/c97db3b65f0a89c5e9d498495648b9903dee07b8/sqlite-framework-cinterop-sqlite3.klib!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.sqlite/sqlite-framework-iosarm64/2.5.0-alpha11/dbd7883778a43f19091af4caac34151c7ec24e36/sqlite-framework.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.sqlite/sqlite-framework-iosarm64/2.5.0-alpha11/f025ae3e65ab2e827bc57759c4cdb4bd346c73ca/sqlite-framework-iosarm64-2.5.0-alpha11-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

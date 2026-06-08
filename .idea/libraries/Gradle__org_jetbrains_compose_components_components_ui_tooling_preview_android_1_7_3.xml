@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="Gradle: org.jetbrains.compose.components:components-ui-tooling-preview-android:1.7.3" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="org.jetbrains.compose.components" artifactId="components-ui-tooling-preview-android" version="1.7.3" baseVersion="1.7.3" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/1b753b649a70a81c0753fa21f061022c/transformed/library-release/AndroidManifest.xml" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/1b753b649a70a81c0753fa21f061022c/transformed/library-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

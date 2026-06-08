@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.compose.foundation:foundation-layout-android:1.7.6" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.compose.foundation" artifactId="foundation-layout-android" version="1.7.6" baseVersion="1.7.6" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/4c43d45752f3b4226913448ebe5103d7/transformed/foundation-layout-release/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/4c43d45752f3b4226913448ebe5103d7/transformed/foundation-layout-release/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/4c43d45752f3b4226913448ebe5103d7/transformed/foundation-layout-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

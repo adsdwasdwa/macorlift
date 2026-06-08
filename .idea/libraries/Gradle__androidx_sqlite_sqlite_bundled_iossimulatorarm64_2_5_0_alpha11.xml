@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.sqlite:sqlite-bundled-iossimulatorarm64:2.5.0-alpha11" type="kotlin.native" external-system-id="GRADLE">
+    <properties groupId="androidx.sqlite" artifactId="sqlite-bundled-iossimulatorarm64" version="2.5.0-alpha11" baseVersion="2.5.0-alpha11" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.sqlite/sqlite-bundled-iossimulatorarm64/2.5.0-alpha11/885f01c9a803a3b37eb7f1b26b72e1c66f7463f7/sqlite-bundled-cinterop-androidXBundledSqlite.klib!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.sqlite/sqlite-bundled-iossimulatorarm64/2.5.0-alpha11/95762be8bab05425b2f3a89d72867eb79e14bd27/sqlite-bundled.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.sqlite/sqlite-bundled-iossimulatorarm64/2.5.0-alpha11/51773417c4728fd6d01254d8ea4d39c2d4f625bd/sqlite-bundled-iossimulatorarm64-2.5.0-alpha11-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

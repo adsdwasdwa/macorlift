@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: org.jetbrains.skiko:skiko-iosarm64:0.8.18" type="kotlin.native" external-system-id="GRADLE">
+    <properties groupId="org.jetbrains.skiko" artifactId="skiko-iosarm64" version="0.8.18" baseVersion="0.8.18" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.skiko/skiko-iosarm64/0.8.18/cb97df85ffff48e11521eae84272b0dd8b0220e2/skiko-cinterop-uikit.klib!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.skiko/skiko-iosarm64/0.8.18/cd5f9876705cc3801f205e22668b20cb5c8b2e51/skiko.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.skiko/skiko-iosarm64/0.8.18/c3a2105bdba7cfd089eb39c794427e0e814bf86f/skiko-iosarm64-0.8.18-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

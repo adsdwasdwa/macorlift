@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.4" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.lifecycle" artifactId="lifecycle-viewmodel-savedstate" version="2.8.4" baseVersion="2.8.4" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/b6f1b9680d819e6b4bbeceec691f47bb/transformed/lifecycle-viewmodel-savedstate-2.8.4/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/b6f1b9680d819e6b4bbeceec691f47bb/transformed/lifecycle-viewmodel-savedstate-2.8.4/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/b6f1b9680d819e6b4bbeceec691f47bb/transformed/lifecycle-viewmodel-savedstate-2.8.4/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.compose.runtime:runtime-android:1.7.6" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.compose.runtime" artifactId="runtime-android" version="1.7.6" baseVersion="1.7.6" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/936ebae934a9af2a1de8cf039ea0cb6e/transformed/runtime-release/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/936ebae934a9af2a1de8cf039ea0cb6e/transformed/runtime-release/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/936ebae934a9af2a1de8cf039ea0cb6e/transformed/runtime-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

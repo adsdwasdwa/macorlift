@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.room:room-common-iosx64:2.7.0-alpha11" type="kotlin.native" external-system-id="GRADLE">
+    <properties groupId="androidx.room" artifactId="room-common-iosx64" version="2.7.0-alpha11" baseVersion="2.7.0-alpha11" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.room/room-common-iosx64/2.7.0-alpha11/63ee241d3a45498fd8aa58919f508a65556173d/room-common.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.room/room-common-iosx64/2.7.0-alpha11/1c21f8022ceb9742bb3f580295ff966b9f26f677/room-common-iosx64-2.7.0-alpha11-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

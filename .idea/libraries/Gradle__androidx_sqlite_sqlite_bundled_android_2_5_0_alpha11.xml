@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.sqlite:sqlite-bundled-android:2.5.0-alpha11" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.sqlite" artifactId="sqlite-bundled-android" version="2.5.0-alpha11" baseVersion="2.5.0-alpha11" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/3d525ee3da57deff9d08cd0679115e13/transformed/sqlite-bundled-release/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/3d525ee3da57deff9d08cd0679115e13/transformed/sqlite-bundled-release/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/3d525ee3da57deff9d08cd0679115e13/transformed/sqlite-bundled-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

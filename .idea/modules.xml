@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/MacroLift.iml" filepath="$PROJECT_DIR$/.idea/modules/MacroLift.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MacroLift.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MacroLift.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MacroLift.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MacroLift.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MacroLift.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MacroLift.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/MacroLift.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/MacroLift.app.unitTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.androidMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.androidMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.appleMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.appleMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.appleTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.appleTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.commonMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.commonMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.commonTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.commonTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosArm64Main.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosArm64Main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosArm64Test.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosArm64Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosSimulatorArm64Main.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosSimulatorArm64Main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosSimulatorArm64Test.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosSimulatorArm64Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosX64Main.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosX64Main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosX64Test.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.iosX64Test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.nativeMain.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.nativeMain.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.nativeTest.iml" filepath="$PROJECT_DIR$/.idea/modules/composeApp/MacroLift.composeApp.nativeTest.iml" />
+    </modules>
+  </component>
+</project>

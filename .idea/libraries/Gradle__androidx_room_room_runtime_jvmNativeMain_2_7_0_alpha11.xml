@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.room:room-runtime:jvmNativeMain:2.7.0-alpha11" type="kotlin.common" external-system-id="GRADLE">
+    <properties groupId="androidx.room" artifactId="room-runtime" version="2.7.0-alpha11" baseVersion="2.7.0-alpha11" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/.kotlin/metadata/kotlinTransformedMetadataLibraries/androidx.room-room-runtime-2.7.0-alpha11-jvmNativeMain-bG9DLQ.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.room/room-runtime/2.7.0-alpha11/87cccbf02dacdcb6c13a6e6da958519390f4dbd0/room-runtime-2.7.0-alpha11-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

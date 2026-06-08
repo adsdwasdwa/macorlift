@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: org.jetbrains.skiko:skiko-iossimulatorarm64:0.8.18" type="kotlin.native" external-system-id="GRADLE">
+    <properties groupId="org.jetbrains.skiko" artifactId="skiko-iossimulatorarm64" version="0.8.18" baseVersion="0.8.18" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.skiko/skiko-iossimulatorarm64/0.8.18/1d68cc2f0402a945f149510ca11358eb3a0bb347/skiko.klib!/" />
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.skiko/skiko-iossimulatorarm64/0.8.18/9730e3eeb765367531e2abbd73eb99bfd1ef79d5/skiko-cinterop-uikit.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.jetbrains.skiko/skiko-iossimulatorarm64/0.8.18/c3a2105bdba7cfd089eb39c794427e0e814bf86f/skiko-iossimulatorarm64-0.8.18-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

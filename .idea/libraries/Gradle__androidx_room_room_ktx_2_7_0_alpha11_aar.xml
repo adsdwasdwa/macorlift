@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.room:room-ktx:2.7.0-alpha11@aar" external-system-id="GRADLE">
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/2c4171d11dfa05ba8065aeb582cbbf7c/transformed/room-ktx-2.7.0-alpha11/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/2c4171d11dfa05ba8065aeb582cbbf7c/transformed/room-ktx-2.7.0-alpha11/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/2c4171d11dfa05ba8065aeb582cbbf7c/transformed/room-ktx-2.7.0-alpha11/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.room/room-ktx/2.7.0-alpha11/2318489c4bd45a5215cbf75ec592ef2aaf366b3b/room-ktx-2.7.0-alpha11-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

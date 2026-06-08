@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.collection:collection-iosx64:1.4.2" type="kotlin.native" external-system-id="GRADLE">
+    <properties groupId="androidx.collection" artifactId="collection-iosx64" version="1.4.2" baseVersion="1.4.2" />
+    <CLASSES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-iosx64/1.4.2/cee16562ec55ee806b5c8f5c91ad166fdf12b93c/collection.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.collection/collection-iosx64/1.4.2/ae88005388678866b6d64c006a40cc5f4f4313ac/collection-iosx64-1.4.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>

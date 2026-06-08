@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.compose.ui:ui-unit-android:1.7.6" type="java-imported" external-system-id="GRADLE">
+    <properties groupId="androidx.compose.ui" artifactId="ui-unit-android" version="1.7.6" baseVersion="1.7.6" />
+    <CLASSES>
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/20e770473ac017b43437ca3d077069c0/transformed/ui-unit-release/AndroidManifest.xml" />
+      <root url="file://$USER_HOME$/.gradle/caches/9.5.1/transforms/20e770473ac017b43437ca3d077069c0/transformed/ui-unit-release/res" />
+      <root url="jar://$USER_HOME$/.gradle/caches/9.5.1/transforms/20e770473ac017b43437ca3d077069c0/transformed/ui-unit-release/jars/classes.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

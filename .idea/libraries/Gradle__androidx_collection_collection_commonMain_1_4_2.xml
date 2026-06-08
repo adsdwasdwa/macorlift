@@ -1,0 +1,12 @@
+<component name="libraryTable">
+  <library name="Gradle: androidx.collection:collection:commonMain:1.4.2" type="kotlin.common" external-system-id="GRADLE">
+    <properties groupId="androidx.collection" artifactId="collection" version="1.4.2" baseVersion="1.4.2" />
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/.kotlin/metadata/kotlinTransformedMetadataLibraries/androidx.collection-collection-1.4.2-commonMain-GMwabQ.klib!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$USER_HOME$/.gradle/caches/modules-2/files-2.1/androidx.collection/collection/1.4.2/9fdd00718197e7e99a20f731e17bbc5a24af076e/collection-1.4.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
